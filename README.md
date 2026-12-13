@@ -1,8 +1,6 @@
 # SOSANTA-BOT
 
-> This is the stupidest bot for "Tayniy Santa".
-
-Made by @JJBT @mbappe (denchik) and @lqrhy3
+> This is the stupidest bot for "Tayniy Santa". Made by @JJBT @mbappe (denchik) and @lqrhy3
 
 SoSanta collects gift wishes in private chats. Once you and your recipient have both left a wish, it tells you who to shop for.
 You can edit your wish until the deadline, and your Santa gets a heads-up when it changes.
