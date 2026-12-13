@@ -1,0 +1,18 @@
+{
+  "year": 2027,
+  "timezone": "Europe/Chisinau",
+  "participants": [
+    "first_friend",
+    "second_friend",
+    "third_friend",
+    "fourth_friend"
+  ],
+  "exceptions": [
+    ["first_friend", "second_friend"]
+  ],
+  "budget": "до 30 €",
+  "exchange_date": "2026-12-31",
+  "exchange_time": "20:00",
+  "wish_deadline": "2026-12-26T21:00",
+  "organizer": "first_friend"
+}
